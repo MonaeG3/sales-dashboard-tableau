@@ -16,3 +16,6 @@ This project analyzes retail sales and customer data to identify trends, optimiz
 
 ## Project Purpose
 Demonstrates data analysis, SQL querying, and dashboard development using Tableau.
+## Dashboard Preview
+
+![Sales Dashboard](sales_dashboard.png)
